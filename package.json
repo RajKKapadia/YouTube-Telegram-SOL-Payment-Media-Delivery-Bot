@@ -1,0 +1,51 @@
+{
+  "name": "telegram-sol-payment-media-delivery-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot that sells media files for native SOL payments.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "mock:payment": "tsx src/scripts/mockPayment.ts",
+    "seed:dummy-products": "tsx src/scripts/seedDummyProducts.ts",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "telegram",
+    "solana",
+    "solana-pay",
+    "grammy",
+    "drizzle"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.0.8",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "dependencies": {
+    "@grammyjs/runner": "^2.0.3",
+    "@solana/web3.js": "^1.98.4",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.0",
+    "grammy": "^1.42.0",
+    "pg": "^8.16.3",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "@types/pg": "^8.15.5",
+    "@types/qrcode": "^1.5.6",
+    "drizzle-kit": "^0.31.4",
+    "tsx": "^4.20.6",
+    "typescript": "^6.0.3",
+    "vitest": "^4.0.15"
+  }
+}
